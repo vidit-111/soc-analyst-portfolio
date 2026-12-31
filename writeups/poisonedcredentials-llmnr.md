@@ -1,7 +1,6 @@
 # PoisonedCredentials - LLMNR/NBT-NS Poisoning Analysis
 
-**Environment:** CyberDefenders (Blue Team CTF) | **Category:** Network Forensics | **Difficulty:** [add] | **Date completed:** [add your date, YYYY-MM-DD]
-**Tags:** `network-forensics` `wireshark` `llmnr` `nbt-ns` `ntlm` `smb` `credential-access` `active-directory` `mitre-attack`
+**Environment:** CyberDefenders (Blue Team CTF) | **Category:** Network Forensics | **Date completed:** 2026-12-31 | **Tags:** `network-forensics` `wireshark` `llmnr` `nbt-ns` `ntlm` `smb` `credential-access` `active-directory` `mitre-attack`
 
 > Educational lab exercise from CyberDefenders. Challenge-specific answer values (the mistyped name, the rogue host's IP, the second victim, the captured username and hostname) are redacted or masked in line with the platform's terms. The focus is the analysis methodology and the Wireshark filters used.
 
