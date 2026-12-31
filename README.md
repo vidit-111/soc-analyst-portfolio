@@ -21,6 +21,11 @@ Each write-up focuses on **methodology and analysis**: how the investigation was
 | [APT28: Link to Trouble](writeups/apt28-link-to-trouble.md) | TryHackMe SOC Simulator | Full attack-lifecycle investigation of a simulated APT28 intrusion; log correlation and TTP attribution in Splunk, mapped to MITRE ATT&CK |
 | [NerisBot](writeups/nerisbot-splunk-c2-hunt.md) | CyberDefenders | Splunk threat hunt across Suricata and Zeek logs to trace botnet C2; VirusTotal enrichment |
 
+### Threat Intelligence
+| Investigation | Environment | What it demonstrates |
+|---|---|---|
+| [GrabThePhisher](writeups/grabthephisher-phishing-kit.md) | CyberDefenders | Static analysis of a MetaMask phishing kit; exfiltration mechanism, IOC extraction and actor attribution |
+
 ### Digital Forensics (DFIR)
 | Investigation | Environment | What it demonstrates |
 |---|---|---|
