@@ -1,40 +1,67 @@
 # SOC Analyst Lab Portfolio
 
-Blue-team investigation write-ups documenting hands-on SOC lab work - alert triage, phishing and threat-actor investigation, and digital forensics - completed as part of a deliberate transition into cybersecurity from a product management background.
+Blue-team investigation write-ups documenting hands-on SOC lab work across alert triage, threat hunting, digital forensics, network forensics, and malware analysis - completed as part of a deliberate transition into cybersecurity from a product management background.
 
-Each write-up focuses on **methodology and analysis**: how the investigation was approached, what was found, and how findings map to industry frameworks. The aim is to demonstrate the analytical and reporting skills a SOC analyst uses day to day.
+Each write-up focuses on **methodology and analysis**: how the investigation was approached, what was found, and how findings map to industry frameworks. The aim is to demonstrate the analytical and reporting skills a SOC analyst uses day to day, not to reproduce solutions.
 
-> **Disclaimer:** All investigations documented here were carried out in controlled, educational lab environments (TryHackMe SOC Simulator and SOC learning paths). No real systems, organisations, or data are involved. Specific answer values (flags, exact indicator strings, hashes) are redacted or masked in line with the platform's terms of use - the focus is on methodology, not solutions.
+> **Disclaimer:** All investigations here were carried out in controlled, educational lab environments (TryHackMe and CyberDefenders). No real systems, organisations, or data are involved. Specific answer values (flags, exact indicator strings, hashes, usernames) are redacted or masked in line with each platform's terms of use - the focus is on methodology, not solutions.
 
 ---
 
-## Write-ups
+## Write-ups by discipline
 
-| Investigation | Environment | Focus | Key skills demonstrated |
-|---|---|---|---|
-| [APT28: Link to Trouble](writeups/apt28-link-to-trouble.md) | TryHackMe SOC Simulator | Threat-actor intrusion, full attack lifecycle | Log correlation, TTP attribution, ATT&CK mapping, case reporting |
-| [Phishing Unfolding](writeups/phishing-unfolding.md) | TryHackMe SOC Simulator | Real-time phishing triage | Alert triage, dispositioning, IOC extraction, MTTR |
-| [SOC 1 Capstone](writeups/soc1-capstone.md) | TryHackMe SOC 1 | Multi-stage intrusion DFIR | Endpoint/memory/network forensics, PowerShell deobfuscation |
-| [OpenFire - Network Forensics](writeups/openfire-network-forensics.md) | CyberDefenders | PCAP analysis of an Openfire server compromise (CVE-2023-32315) | Network forensics, Wireshark, stream analysis, ATT&CK mapping |
-| [NerisBot-Splunk C2 Hunt](writeups/nerisbot-splunk-c2-hunt.md) | CyberDefenders | Splunk threat hunt across Suricata/Zeek logs to trace botnet C2 | Splunk (SPL), threat hunting, log correlation VirusTotal
-| [XLMRat - Malware Analysis](writeups/xlmrat-malware-analysis.md) | CyberDefenders | Multi-stage de-obfuscation of a RAT infection chain from PCAP | Malware analysis, CyberChef, de-obfuscation, VirusTotal, ATT&CK |
+### Alert Triage & Incident Response
+| Investigation | Environment | What it demonstrates |
+|---|---|---|
+| [Phishing Unfolding](writeups/phishing-unfolding.md) | TryHackMe SOC Simulator | Real-time alert triage, dispositioning and analyst case reporting in Splunk - 100% true-positive rate, 6-minute MTTR |
+
+### Threat Hunting & Threat-Actor Investigation
+| Investigation | Environment | What it demonstrates |
+|---|---|---|
+| [APT28: Link to Trouble](writeups/apt28-link-to-trouble.md) | TryHackMe SOC Simulator | Full attack-lifecycle investigation of a simulated APT28 intrusion; log correlation and TTP attribution in Splunk, mapped to MITRE ATT&CK |
+| [NerisBot](writeups/nerisbot-splunk-c2-hunt.md) | CyberDefenders | Splunk threat hunt across Suricata and Zeek logs to trace botnet C2; VirusTotal enrichment |
+
+### Digital Forensics (DFIR)
+| Investigation | Environment | What it demonstrates |
+|---|---|---|
+| [SOC 1 Capstone](writeups/soc1-capstone.md) | TryHackMe SOC 1 | Multi-stage intrusion forensics across endpoint, memory, network and SIEM - Wireshark, Volatility 3, Sysmon, Timeline Explorer, oletools |
+
+### Network Forensics
+| Investigation | Environment | What it demonstrates |
+|---|---|---|
+| [OpenFire](writeups/openfire-network-forensics.md) | CyberDefenders | PCAP analysis of an Openfire server compromise (CVE-2023-32315); Wireshark stream reconstruction |
+| [PoisonedCredentials](writeups/poisonedcredentials-llmnr.md) | CyberDefenders | LLMNR/NBT-NS poisoning and NTLM credential theft/reuse from PCAP; an Active Directory attack analysed in Wireshark |
+
+### Malware Analysis
+| Investigation | Environment | What it demonstrates |
+|---|---|---|
+| [XLMRat](writeups/xlmrat-malware-analysis.md) | CyberDefenders | Multi-stage de-obfuscation of a RAT infection chain; static payload hashing in CyberChef, VirusTotal attribution |
+
+### Cloud Forensics
+| Investigation | Environment | What it demonstrates |
+|---|---|---|
+| AWSRaid *(in progress)* | CyberDefenders | AWS CloudTrail investigation in Splunk - cloud persistence, privilege escalation and credential access |
+
 ---
 
 ## Tools & techniques
 
-- **SIEM / monitoring:** Splunk, Elastic Stack / Kibana
-- **DFIR / analysis:** Wireshark, Volatility 3, Sysmon, Timeline Explorer, oletools, CyberChef, VirusTotal
-- **Frameworks / methods:** MITRE ATT&CK, Cyber Kill Chain, 5 Ws case reporting, IOC extraction
-- **Core competencies:** Alert triage & dispositioning, phishing analysis, log correlation, memory & endpoint forensics, threat-actor / TTP analysis, incident documentation
+- **SIEM & monitoring:** Splunk, Elastic Stack / Kibana
+- **DFIR & analysis:** Wireshark, Volatility 3, Sysmon, Timeline Explorer, oletools, CyberChef, VirusTotal
+- **Network forensics & hunting:** PCAP & stream analysis, Suricata & Zeek log analysis, threat hunting, C2 identification
+- **Malware analysis:** multi-stage de-obfuscation, static payload hashing, PE metadata analysis
+- **Frameworks & methods:** MITRE ATT&CK, Cyber Kill Chain, 5 Ws case reporting, IOC extraction
 
-## Certifications
+## Certifications & Training
 
+**Certifications**
 - TryHackMe Security Analyst Level 1 (SAL1)
 - Splunk Certified Cybersecurity Defense Analyst (SPLK-5001)
-- TryHackMe SOC 1 and SOC 2
-- TryHackMe Ai Security
-- TryHackMe Agentic Ai Security
 - CompTIA CySA+ (CS0-003) - *in progress*
+
+**Training & learning paths**
+- TryHackMe SOC Level 1 and SOC Level 2 paths
+- TryHackMe AI Security and AI Agentic Security paths
 
 ## Contact
 
