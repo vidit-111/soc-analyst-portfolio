@@ -25,6 +25,7 @@ Each write-up focuses on **methodology and analysis**: how the investigation was
 | Investigation | Environment | What it demonstrates |
 |---|---|---|
 | [GrabThePhisher](writeups/grabthephisher-phishing-kit.md) | CyberDefenders | Static analysis of a MetaMask phishing kit; exfiltration mechanism, IOC extraction and actor attribution |
+| [3CX Supply Chain](writeups/3cx-supply-chain.md) | CyberDefenders | Threat-intel analysis of the 3CX software supply-chain compromise; DLL side-loading, VirusTotal/OSINT, Lazarus attribution |
 
 ### Digital Forensics (DFIR)
 | Investigation | Environment | What it demonstrates |
