@@ -1,6 +1,6 @@
 # 3CX Supply Chain - Threat Intelligence Analysis
 
-**Environment:** CyberDefenders (Blue Team CTF) | **Category:** Threat Intelligence / Supply Chain | **Difficulty:** [add] | **Date completed:** [add your date, YYYY-MM-DD]
+**Environment:** CyberDefenders (Blue Team CTF) | **Category:** Threat Intelligence / Supply Chain | **Date completed:** 2027-01-01 |
 **Tags:** `threat-intelligence` `supply-chain` `dll-side-loading` `virustotal` `osint` `attribution` `mitre-attack`
 
 > Educational lab exercise from CyberDefenders, based on the real, publicly-documented 3CX supply-chain attack. Narrow answer-specific values (exact timestamps, counts, and the specific evasion details) are masked in line with platform terms; the publicly-reported incident facts - the trojanized installer, the side-loading technique, and the attribution - are named as they would be in any threat-intelligence report.
