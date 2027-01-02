@@ -1,6 +1,6 @@
 # Ramnit - Memory Forensics (Volatility)
 
-**Environment:** CyberDefenders (Blue Team CTF) | **Category:** Endpoint / Memory Forensics | **Difficulty:** Easy | **Date completed:** [add your date, YYYY-MM-DD]
+**Environment:** CyberDefenders (Blue Team CTF) | **Category:** Endpoint / Memory Forensics | **Date completed:** 2027-01-02
 **Tags:** `memory-forensics` `volatility3` `malware` `masquerading` `virustotal` `geolocation` `mitre-attack`
 
 > Educational lab exercise from CyberDefenders. Challenge-specific answer values (the exact user path, C2 IP, city, SHA1 hash, compile timestamp, and domain) are redacted or masked in line with the platform's terms. The focus is the memory-analysis methodology and the Volatility workflow used.
