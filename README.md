@@ -43,6 +43,11 @@ Each write-up focuses on **methodology and analysis**: how the investigation was
 |---|---|---|
 | [XLMRat](writeups/xlmrat-malware-analysis.md) | CyberDefenders | Multi-stage de-obfuscation of a RAT infection chain; static payload hashing in CyberChef, VirusTotal attribution |
 
+### Endpoint & Memory Forensics
+| Investigation | Environment | What it demonstrates |
+|---|---|---|
+| [Ramnit](writeups/ramnit-memory-forensics.md) | CyberDefenders | Volatility 3 memory analysis to unmask a process masquerading as a Chrome installer; network IOCs, file dumping and VirusTotal attribution |
+
 ### Cloud Forensics
 | Investigation | Environment | What it demonstrates |
 |---|---|---|
